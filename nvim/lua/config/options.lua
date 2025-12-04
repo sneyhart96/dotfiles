@@ -9,3 +9,6 @@ opt.smartindent = true
 opt.termguicolors = true
 opt.splitright = true
 opt.splitbelow = true
+
+opt.ignorecase = true
+opt.smartcase = true
