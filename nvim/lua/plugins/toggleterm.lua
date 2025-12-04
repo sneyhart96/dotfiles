@@ -2,9 +2,9 @@ return {
 	"akinsho/toggleterm.nvim",
 	config = function()
 		require("toggleterm").setup({
-			open_mapping = "<leader><C-t>",
+			open_mapping = "<A-t>",  
 			direction = "horizontal",
-			size = function()
+			size = function() 
 				return math.floor(vim.o.lines * 0.25)
 			end,
 			persist_size = true,

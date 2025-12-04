@@ -1,6 +1,9 @@
+local map = vim.keymap.set
+
 vim.g.mapleader = " "
 
-local map = vim.keymap.set
+map("n", " ", "<Nop>", {silent = true})
+map("n", "s", "<Nop>", {silent = true})
 
 map("n", "<leader>sv", ":vsplit<CR>")
 map("n", "<leader>sh", ":split<CR>")
